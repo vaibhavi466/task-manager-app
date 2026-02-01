@@ -40,7 +40,7 @@ Follow these steps to run the project locally:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/task-manager-app.git
+git clone https://github.com/vaibhavi466/task-manager-app.git
 cd task-manager-app
 ```
 
