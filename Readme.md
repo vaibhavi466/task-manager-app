@@ -97,9 +97,8 @@ cd task-manager-app
 ## Deployment
 
 ### Live Demo Links
-- **Frontend (Vercel):** Optimized for Vercel deployment.
-- **Backend (Render):** Configured for Render web services. 
-
+- **Frontend (Vercel):** https://task-manager-app-alpha-sooty.vercel.app
+- **Backend (Render):** https://task-manager-api-nv87.onrender.com
 ---
 
 ## Author
